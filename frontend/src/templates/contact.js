@@ -31,6 +31,7 @@ export function renderContactPage() {
 			</section>
 			<section>
 				<h2>Get in Touch</h2>
+				<p class="contact-name">${site.contactName}</p>
 				<a href="mailto:${site.email}">${site.email}</a>
 				<a href="tel:${site.phone}">${site.phoneDisplay}</a>
 			</section>

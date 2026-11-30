@@ -115,7 +115,7 @@ export function renderHead(pageKey, extraNodes = []) {
 export function renderHeader() {
 	return `
 		<header class="site-header">
-			<button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span></button>
+			<button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span class="menu-icon" aria-hidden="true"><span></span><span></span></span><span class="menu-label">Menu</span></button>
 			<nav class="site-menu" id="site-menu" aria-label="Main navigation" hidden>
 				<a href="/">Home</a>
 				<a href="/products/">Products</a>

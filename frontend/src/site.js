@@ -3,9 +3,11 @@ export const site = {
 	name: "Tide to Table",
 	url: "https://tidetotable.com.sg",
 	locale: "en_SG",
-	email: "delphine.lim@tidetotable.com.sg",
-	phone: "+6590048780",
-	phoneDisplay: "+65 9004 8780",
+	// Main contact shown on the contact page, in the footer and in structured data.
+	contactName: "Nick Chia",
+	email: "nick.chia@tidetotable.com.sg",
+	phone: "+6585121900",
+	phoneDisplay: "+65 8512 1900",
 	address: {
 		street: "808 French Road #04-151, Kitchener Complex",
 		locality: "Singapore",
@@ -29,7 +31,7 @@ export const pages = {
 	contact: {
 		path: "/contact-us/",
 		title: "Contact Us | Tide to Table Seafood Supplier Singapore",
-		description: "Contact Tide to Table for wholesale seafood enquiries in Singapore. Visit 808 French Road, Kitchener Complex, or call +65 9004 8780.",
+		description: "Contact Tide to Table for wholesale seafood enquiries in Singapore. Visit 808 French Road, Kitchener Complex, or call +65 8512 1900.",
 		breadcrumb: "Contact Us",
 	},
 };

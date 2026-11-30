@@ -22,7 +22,7 @@
 
 1. **Deploy `frontend/dist/`** (including the hidden `.htaccess`) to the Hostinger web root, replacing WordPress. Back up WordPress first.
 2. **Google Search Console**: verify `tidetotable.com.sg`, submit `https://tidetotable.com.sg/sitemap.xml`, then use URL Inspection on `/`, `/products/` and `/contact-us/`. Over the following weeks, check "Pages" for 404s from old URLs that aren't covered in `.htaccess`.
-3. **Google Business Profile**: create or claim a profile with the exact same name, address and phone as the site (808 French Road #04-151, Kitchener Complex, Singapore 200808 · +65 9004 8780). For local search this matters more than anything on the page.
+3. **Google Business Profile**: create or claim a profile with the exact same name, address and phone as the site (808 French Road #04-151, Kitchener Complex, Singapore 200808 · +65 8512 1900). For local search this matters more than anything on the page.
 4. **Bing Webmaster Tools**: import the site from Search Console.
 5. Test with the [Rich Results Test](https://search.google.com/test/rich-results) and the [PageSpeed Insights](https://pagespeed.web.dev/) after deploy.
 

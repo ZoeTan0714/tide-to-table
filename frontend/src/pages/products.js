@@ -69,6 +69,11 @@ function selectCategory(value) {
 	renderProducts(value);
 }
 
+// A shorter result list would otherwise leave the reader scrolled past it.
+function scrollToTop() {
+	window.scrollTo({ top: 0 });
+}
+
 categoryButtons.forEach((button) => {
 	button.addEventListener("click", () => {
 		const value = button.dataset.category;
@@ -79,15 +84,19 @@ categoryButtons.forEach((button) => {
 			expandedCategory = hasSubcategories && expandedCategory !== value ? value : null;
 			updateCategorySelection();
 			renderProducts(value);
+			scrollToTop();
 			return;
 		}
 		selectCategory(value);
+		scrollToTop();
 	});
 });
 
 subcategoryList.addEventListener("click", (event) => {
 	const button = event.target.closest("button[data-category]");
-	if (button) selectCategory(button.dataset.category);
+	if (!button) return;
+	selectCategory(button.dataset.category);
+	scrollToTop();
 });
 
 document.addEventListener("click", (event) => {
